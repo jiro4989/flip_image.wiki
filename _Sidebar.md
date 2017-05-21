@@ -1,9 +1,9 @@
 ***[flip_image](Home)***
 ---
-[Overview](Overview)  
-**[Download](Download)**  
-**[Usage](Usage)**  
-[Update](Update)  
+[概要](Overview)  
+**[ダウンロード](Download)**  
+**[使い方](Usage)**  
+[アップデート](Update)  
 [FAQ](FAQ)  
-[Please](Please)  
+[作者からのお願い](Please)  
 

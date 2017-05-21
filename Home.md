@@ -1,7 +1,7 @@
-- [Overview](Overview)
-- **[Download](Download)**
-- **[Usage](Usage)**
-- [Update](Update)
-- [FAQ](FAQ)
-- [Please](Please)
+[概要](Overview)  
+**[ダウンロード](Download)**  
+**[使い方](Usage)**  
+[アップデート](Update)  
+[FAQ](FAQ)  
+[作者からのお願い](Please)  
 
