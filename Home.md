@@ -1,11 +1,11 @@
-- バージョン       : 1.0.0
-- 作者             : 次郎 (Jiro)
-- 作成日           : 2017/05/21
-- 最終更新日       : 2017/05/21
-- 作者HP           : [次ログ](https://jiro4989.github.io)
-- 連絡先           : [Twitter](https://twitter.com/jiro_saburomaru)
-- 実行ファイル名   : flip_image.jar
-- 動作確認・開発環境
+バージョン       : 1.0.0  
+作者             : 次郎 (Jiro)  
+作成日           : 2017/05/21  
+最終更新日       : 2017/05/21  
+作者HP           : [次ログ](https://jiro4989.github.io)  
+連絡先           : [Twitter](https://twitter.com/jiro_saburomaru)  
+実行ファイル名   : flip_image.jar  
+動作確認・開発環境
   - OS             : Windows 10 Home
   - プロセッサ     : Hz Intel Core i7-4770K
   - メモリ         : 8GB RAM
